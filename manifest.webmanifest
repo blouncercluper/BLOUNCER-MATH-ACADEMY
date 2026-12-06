@@ -7,7 +7,6 @@
   "theme_color":"#172554",
   "description":"BLOUNCER SIGMA COMUNITY — interactive learning community",
   "icons":[
-    {"src":"./logo.svg","sizes":"any","type":"image/svg+xml","purpose":"any"},
     {"src":"./logo.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
   ]
 }
