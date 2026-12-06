@@ -1,4 +1,4 @@
-# BLOUNCER MATH ACADEMY
+# BLOUNCER SIGMA COMUNITY
 
 Standalone, installable web app for a private mathematics tutoring workflow.
 
